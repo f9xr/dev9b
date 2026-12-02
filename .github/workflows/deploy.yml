@@ -82,8 +82,12 @@ jobs:
             --gc \
             --minify \
             --cleanDestinationDir \
-            --baseURL "${{ steps.pages.outputs.base_url }}/" \
+            --baseURL "https://f9xr.org/dev9b/" \
             --cacheDir "${{ runner.temp }}/hugo_cache"
+        # Hardcoded https canonical URL: the Pages site_url is http, which made
+        # every sitemap/og:url/JSON-LD URL http while canonicals were https.
+        # If the Pages site_url is ever corrected to https, steps.pages.outputs.base_url
+        # can be restored here.
       - name: Verify machine-readable outputs
         run: |
           set -euo pipefail
