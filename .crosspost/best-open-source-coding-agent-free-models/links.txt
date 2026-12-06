@@ -1,0 +1,2 @@
+site = https://f9xr.org/dev9b/p/best-open-source-coding-agent-free-models/
+devto = https://dev.to/f9xrteam/best-open-source-coding-agent-and-free-models-2026-2e32

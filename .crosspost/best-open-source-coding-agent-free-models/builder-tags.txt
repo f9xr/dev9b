@@ -1,0 +1,4 @@
+opencode
+ai-coding-agent
+ai-tools
+vibe-coding
