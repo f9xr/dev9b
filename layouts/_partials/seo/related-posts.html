@@ -34,7 +34,7 @@
             {{- if $image -}}
             <div class="article-image" style="margin-bottom: var(--dev9b-spacing-md); min-height: 150px;">
                 <a href="{{ .RelPermalink }}" style="display: block; height: 100%;">
-                    <img src="{{ $image.Permalink }}" alt="{{ .Title }}" loading="lazy" style="width: 100%; height: 150px; object-fit: cover; border-radius: var(--dev9b-rounded-sm);">
+                    <img src="{{ $image.Permalink }}" alt="{{ .Title }}" width="{{ $image.Width }}" height="{{ $image.Height }}" loading="lazy" style="width: 100%; height: 150px; object-fit: cover; border-radius: var(--dev9b-rounded-sm); aspect-ratio: 2 / 1;">
                 </a>
             </div>
             {{- end -}}

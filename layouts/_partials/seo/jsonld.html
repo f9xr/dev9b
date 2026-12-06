@@ -37,10 +37,8 @@
         "url" $orgURL
         "areaServed" "Worldwide"
         "availableLanguage" (slice "English"))
-    "address" (dict
-        "@type" "PostalAddress"
-        "addressCountry" "NO")
--}}
+    -}}
+    {{- /* No PostalAddress: global online blog, no physical location to claim. */ -}}
 {{- $graph = $graph | append $organization -}}
 
 {{- if .IsHome }}

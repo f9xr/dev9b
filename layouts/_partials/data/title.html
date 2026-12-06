@@ -11,6 +11,9 @@
 
 {{- if eq .Kind "404" -}}
     {{ $title = $title | append (printf "Page not found - %s" $siteTitle) }}
+{{- else if eq .Kind "term" -}}
+    {{- /* Differentiate tag archives from same-named categories in SERPs */ -}}
+    {{ $title = $title | append (printf "%s Tag Archive - %s" $pageTitle $siteTitle) }}
 {{- else if and .IsNode (ne .Kind "home") -}}
     {{ $title = $title | append (printf "%s - %s" $pageTitle $siteTitle) }}
 {{- else -}}

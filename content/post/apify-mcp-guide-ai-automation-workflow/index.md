@@ -110,7 +110,7 @@ Sign up on [Apify](https://apify.com/). The free plan is enough for testing. Kee
 
 ### Step 2: Choose your AI client
 
-Apify's docs cover popular options including Claude Desktop, Cursor, VS Code, and coding agents such as Claude Code and Codex. If you're using Claude or Cursor for the first time, check out our guides on [top MCP servers every marketer should use](/p/top-mcp-servers-every-marketer-should-use/) and [best Claude connectors for marketers](/p/best-claude-connectors-for-marketers-2026/) to see how this fits with other tools.
+Apify's docs cover popular options including Claude Desktop, Cursor, VS Code, and coding agents such as Claude Code and Codex.
 
 ### Step 3: Connect the server
 
@@ -188,10 +188,10 @@ Once a request gives you useful output, note the Actor and the inputs. Repeat it
 ### A simple three step workflow to copy
 
 1. **Collect:** Your AI uses Apify MCP to gather data from the web.
-2. **Analyze:** The AI summarizes, scores or flags what matters. For a look at how agents fit into broader marketing work, check out [AI agents that automate your marketing workflow](/p/ai-agents-automate-business-marketing-workflow/).
+2. **Analyze:** The AI summarizes, scores or flags what matters.
 3. **Act:** You send the output to a spreadsheet, CRM, email draft or your team chat using your existing automation tool.
 
-Apify's own platform also supports integrations with tools such as Zapier, Make and n8n, so you can pass results onward without writing code. If you're just getting started with automation, our guide on [social media automation with Pabbly Connect](/p/pabbly-connect-social-media-automation-guide/) can help you wire things up.
+Apify's own platform also supports integrations with tools such as Zapier, Make and n8n, so you can pass results onward without writing code. If you're just getting started with automation, see our guide on [how to install n8n locally on your PC](/p/how-to-install-n8n-locally-on-pc/).
 
 ## Costs: What to Expect
 
@@ -208,7 +208,7 @@ Apify also supports agentic payments, which let agents pay for Actor runs withou
 
 ## Risks and Good Habits
 
-Giving an AI agent web access is powerful, so treat it like a new team member who needs clear boundaries. If you're concerned about bots hitting your own site, it's worth reading [how to block AI crawlers on your site](/p/block-ai-crawlers-on-your-site/).
+Giving an AI agent web access is powerful, so treat it like a new team member who needs clear boundaries. Only connect Actors you have reviewed, keep secrets out of prompts, and audit what the agent is allowed to read.
 
 | Risk | What to do |
 |---|---|

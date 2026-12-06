@@ -68,8 +68,10 @@ SortBy              = "default"
 [meta]
     author = "F9XR Team"
     oglocale = "en_US"
-    geoRegion = "NO"
-    geoPlacename = "Norway"
+    # geo.* intentionally unset: this is a global blog with no physical location,
+    # and a wrong geo.region misleads crawlers and AI entity extraction.
+    geoRegion = ""
+    geoPlacename = ""
     geoPosition = ""
 
 ## Google Analytics 4 (gtag.js) - emitted by layouts/_partials/head/custom.html

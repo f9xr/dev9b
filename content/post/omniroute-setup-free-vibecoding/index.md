@@ -93,7 +93,7 @@ The dashboard opens at `http://localhost:20128`. The API lives at `http://localh
 
 On first run you will see a simple setup flow. Change the default password under Configuration → Security if you plan to leave it running, especially on a shared machine. This is what the main dashboard looks like once it is up:
 
-![Screenshot of the OmniRoute dashboard main screen showing the provider catalog, gateway status, and usage panels](MainOmniRoute.png)
+![Screenshot of the OmniRoute dashboard main screen showing the provider catalog, gateway status, and usage panels](main-omniroute-dashboard.png)
 
 ### 3. Connect Providers
 

@@ -170,7 +170,7 @@ You can also run the same flow from outside the TUI:
 opencode auth login
 ```
 
-Once connected, use `/models` inside the TUI to browse and switch between the models available to your account. If you don't want to manage individual provider keys, OpenCode Zen offers a curated, pay-as-you-go model list as an alternative.
+Once connected, use `/models` inside the TUI to browse and switch between the models available to your account. If you don't want to manage individual provider keys, OpenCode Zen offers a curated, pay-as-you-go model list as an alternative. To start without spending anything, our guide to the [best open-source coding agent and free models](/p/best-open-source-coding-agent-free-models/) lists the current zero-cost options and how to run a model locally.
 
 ## Core Commands and Keybinds
 
