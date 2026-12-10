@@ -423,7 +423,7 @@ GitHub Pages is a great starting line. Plan your move when any of these appear:
 | Vercel | Next.js and React with server features | Pricing grows with team size and usage |
 | Codeberg Pages | Privacy minded, non-profit hosting | Smaller ecosystem |
 
-Curious about alternatives to GitHub? We covered [hosting static websites on Codeberg Pages](/p/how-to-host-static-websites-codeberg-pages/) separately. And if you work with other static frameworks, see how to [deploy Astro to GitHub Pages](/p/how-to-deploy-astro-github-pages/) or follow the [Hugo and GitHub Pages setup](/p/hugo-github-pages-setup/).
+Curious about alternatives to GitHub? Our comparison of [22 GitHub Pages alternatives](/p/github-pages-alternatives-2026/) covers hosting, pricing, and what happens at each free limit, and we also covered [hosting static websites on Codeberg Pages](/p/how-to-host-static-websites-codeberg-pages/) separately. And if you work with other static frameworks, see how to [deploy Astro to GitHub Pages](/p/how-to-deploy-astro-github-pages/) or follow the [Hugo and GitHub Pages setup](/p/hugo-github-pages-setup/).
 
 ## Pre-launch checklist
 

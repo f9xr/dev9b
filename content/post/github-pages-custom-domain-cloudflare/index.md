@@ -400,7 +400,7 @@ GitHub Pages accepts only one custom domain per repository. To serve additional 
 
 The whole process comes down to five things done in the right order: claim the domain in GitHub Pages before touching DNS, create the correct record type for apex versus subdomain, keep the proxy off until the certificate exists, set SSL to Full (strict) before turning the proxy on, and stop your build from eating the `CNAME` file.
 
-Get those right and you have a free, globally distributed, HTTPS-enabled static site on a domain you own, deployed by a `git push`.
+Get those right and you have a free, globally distributed, HTTPS-enabled static site on a domain you own, deployed by a `git push`. If you later outgrow Pages, our guide to [22 GitHub Pages alternatives](/p/github-pages-alternatives-2026/) covers hosts that do the same job with fewer limits.
 
 Every article on this site goes through the F9XR review board against the standards in our [editorial policy](/editorial-policy/). Spot something off or think a DNS edge case is missing? Open the post from the toolbar above and file a change - suggest a fix on [GitHub](https://github.com/) by hitting the **Suggest changes** button on this page, or read about [contributing](/contribute/). This draft was drafted with AI assistance and verified against the Cloudflare and GitHub documentation linked throughout.
 
