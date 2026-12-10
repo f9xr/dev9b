@@ -1,0 +1,2 @@
+site = https://f9xr.org/dev9b/p/github-pages-alternatives-2026/
+devto = https://dev.to/f9xrteam/leaving-github-pages-22-hosts-to-try-in-2026-and-2027-38kp
