@@ -1,0 +1,2 @@
+site = https://f9xr.org/dev9b/p/agentrouter-vscode-setup-free-vibe-coding/
+devto = https://dev.to/f9xrteam/agentrouter-in-vs-code-free-ai-credits-honest-limits-3ndb

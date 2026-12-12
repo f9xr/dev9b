@@ -1,0 +1,32 @@
+Cross-post kit for agentrouter-vscode-setup-free-vibe-coding
+=============================================================
+
+Source: content/post/agentrouter-vscode-setup-free-vibe-coding/index.md
+Site:   https://f9xr.org/dev9b/p/agentrouter-vscode-setup-free-vibe-coding/
+Cover:  https://raw.githubusercontent.com/f9xr/dev9b/master/content/post/agentrouter-vscode-setup-free-vibe-coding/cover.jpg
+
+Commit and push this article, .crosspost/agentrouter-vscode-setup-free-vibe-coding/ and static/crosspost/agentrouter-vscode-setup-free-vibe-coding/
+before publishing anywhere. dev.to and Medium fetch images by URL.
+
+DEV.TO
+  Published by this tool. Status: live https://dev.to/f9xrteam/agentrouter-in-vs-code-free-ai-credits-honest-limits-3ndb
+  File: .crosspost/agentrouter-vscode-setup-free-vibe-coding/devto.md (source stays published: false).
+
+MEDIUM
+  1. Open https://medium.com/new-story
+  2. Type the title from the source front matter (Medium never fills it).
+  3. Open .crosspost/agentrouter-vscode-setup-free-vibe-coding/medium.html in a browser, select all, copy,
+     and paste into the Medium body. Tables are PNG images hosted on
+     raw.githubusercontent.com, and Medium re-hosts them.
+  4. Add topics and publish.
+
+AWS BUILDER CENTER
+  1. builder.aws.com -> + -> Article.
+  2. Title: .crosspost/agentrouter-vscode-setup-free-vibe-coding/builder-title.txt
+  3. Description: .crosspost/agentrouter-vscode-setup-free-vibe-coding/builder-description.txt
+  4. Paste the body from .crosspost/agentrouter-vscode-setup-free-vibe-coding/builder.html (tables render natively).
+  5. Tags (max 5): .crosspost/agentrouter-vscode-setup-free-vibe-coding/builder-tags.txt
+  6. Upload the cover: content/post/agentrouter-vscode-setup-free-vibe-coding/cover.jpg
+     (recommended 1200x675).
+
+Re-run: python scripts/crosspost/crosspost.py build agentrouter-vscode-setup-free-vibe-coding
