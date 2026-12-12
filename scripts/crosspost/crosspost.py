@@ -362,6 +362,8 @@ def unwrap_paragraphs(body: str) -> str:
 
 def rewrite_markdown_urls(body: str, config: dict, slug: str) -> str:
     base_site = config["site_url"].rstrip("/")
+    root_match = re.match(r"^(https?://[^/]+)", base_site)
+    root_site = root_match.group(1) if root_match else base_site
 
     def image(match: re.Match) -> str:
         alt, target = match.group(1), match.group(2).strip()
@@ -378,6 +380,8 @@ def rewrite_markdown_urls(body: str, config: dict, slug: str) -> str:
         label, target = match.group(1), match.group(2).strip()
         if re.match(r"^(https?:|mailto:|#|tel:)", target):
             return match.group(0)
+        if target.startswith("/yoprompts/"):
+            return f"[{label}]({root_site}{target})"
         if target.startswith("/"):
             return f"[{label}]({base_site}{target})"
         clean = posixpath.normpath(target.lstrip("./"))
