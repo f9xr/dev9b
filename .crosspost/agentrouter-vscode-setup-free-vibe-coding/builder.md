@@ -69,7 +69,7 @@ This is the limit that surprises people. Since August 27, 2026, Claude and GPT c
 
 When a batch is used up, requests fail with `402 Budget pool quota has been exhausted` even if your wallet is positive. The FAQ suggests switching to DeepSeek or GLM until the next batch. Do not hammer retries; they will not refill the pool.
 
-![AgentRouter system notice showing gpt-6-2-sol and gpt-6-2-astra going offline on December 12, 2026, with DeepSeek V4.1 Flash and Step 5 announced](agentrouter-model-notice.webp "The site's own notice shows how quickly the model list changes")
+![AgentRouter system notice showing gpt-6-2-sol and gpt-6-2-astra going offline on December 12, 2026, with DeepSeek V4.1 Flash and Step 5 announced](https://raw.githubusercontent.com/f9xr/dev9b/master/content/post/agentrouter-vscode-setup-free-vibe-coding/agentrouter-model-notice.webp)
 
 ### Model names change without much warning
 
