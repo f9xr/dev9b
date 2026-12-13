@@ -56,6 +56,23 @@ Get-ChildItem .crosspost -Recurse -Include medium.html,builder.html |
 Then spot-check the links. Every `f9xr.org` URL in the artifact should return
 HTTP 200 before the HTML is pasted into Medium or Builder Center.
 
+## Screenshots
+
+The article's inline screenshots come from the page bundle, so the build does
+not need a separate upload step.
+
+- **dev.to** downloads each body image and rehosts it under `uploads/articles/`.
+  After `publish`, open the article and confirm every screenshot is visible and
+  its alt text survived. The images are no longer recognizable by filename,
+  because dev.to re-encodes them, so check the alt text and count instead.
+- **Medium** converts table images to PNG under `static/crosspost/<slug>/` and
+  points at `raw.githubusercontent.com`. Those files must be committed and
+  pushed before the HTML is pasted.
+- **Builder Center** uses the same HTML and needs the cover uploaded by hand.
+
+If the article has no inline screenshots, add them before crossposting rather
+than shipping text-only to three platforms.
+
 ## Prerequisites
 
 - The post passed `publish-gate.ps1`.

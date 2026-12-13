@@ -211,6 +211,31 @@ Place a cover image at `content/post/<slug>/cover.jpg` (recommended 1200x630). R
 - Never publish with a missing cover image.
 - If a user supplies a licensed image, always include attribution in the body.
 
+### 2c. Capture and embed website screenshots
+
+The cover is for social cards and the article header. It does not show the product. When the article is about a website, app, CLI, or hosted service that is publicly reachable, put **2-4 real screenshots inside the body**. A reader should see the actual product before they finish the setup section.
+
+Capture rules:
+- Use a headless browser at a **1600x1000 viewport**, device scale factor 1. Playwright with the installed Chrome channel is the default.
+- Dismiss cookie banners, newsletter modals, and chat widgets before the shot. A consent bar across the bottom of the image looks careless.
+- Never capture an email address, avatar, API key, billing page, or private repo name. Use the logged-out public page, or crop and mask the account area.
+- Wait for fonts and images to settle. A screenshot taken mid-load is worse than no screenshot.
+
+File and SEO rules:
+- Save into the page bundle as **kebab-case WebP**, named for the product and the view: `freepi-free-models.webp`, `opencode-console-free.webp`. Never `screenshot1.png` or `IMG_001`.
+- Convert with Pillow at 1600px wide, `WEBP quality=84, method=6`. Target **under 120 KB per image**.
+- Embed with alt text and a caption: `![Descriptive alt text](file.webp "Caption with context and date")`.
+- **Alt text** describes what the image shows in 8-16 words, for a reader who cannot see it. No keyword lists and no "image of a screenshot" padding.
+- **Caption** adds the detail the image cannot show, such as the date, the account tier, or the setting being demonstrated.
+- Place each image next to the section it supports. Do not collect them at the end of the post.
+- Keep the key claim in the surrounding prose. Never make a screenshot the only place a fact appears, because search engines and screen readers may not extract it.
+- Inline images are **local page-bundle files only**. Never hotlink a screenshot from the vendor's CDN.
+
+Verify after the build:
+- The file exists in `content/post/<slug>/`.
+- The built page contains the `<img>` with both `alt` and `title`, and the WebP path resolves.
+- The dev.to copy rehosts each screenshot and still carries the alt text. Medium and Builder HTML should point at `f9xr.org`, not a doubled path.
+
 ### 3. Write the Post Body
 
 **Target audience:** Software developers of all skill levels.
@@ -275,7 +300,7 @@ Concrete checklist before finishing:
 - **External links**: always descriptive anchors (never bare URLs or "here"/"learn more").
 - **No "Recommended Reading"/"Related Reading"/related-link-list sections.** All related links are woven inline into the prose. The publish gate and the consistency audit FAIL on these sections.
 - **Affiliate links**: if a post contains affiliate URLs (e.g. `?via=`, `ref=`, `partner=` query params), add the disclosure callout blockquote directly after the intro: `> [!NOTE] Disclosure` stating links are affiliate links. The publish gate FAILs affiliate links without disclosure.
-- **Alt text on every inline image**, and inline images must be local page-bundle files (never remote/`?via=`-style image URLs).
+- **Alt text on every inline image**, and inline images must be local page-bundle files (never remote/`?via=`-style image URLs). Website and app posts need 2-4 real screenshots in the body, with descriptive alt text and captions (see 2c).
 - Article length: **at least 1000 words; target 1200-2500** (prose after removing code fences). Welcome/intro pages are exempt.
 - Reference the [Contributor Guide](/contribute/) and the [Editorial Policy](/editorial-policy/) in the conclusion.
 - **Footers**: every post ends with `## Key Takeaways` (3-5 bullets) then `## Conclusion`.
@@ -338,14 +363,62 @@ Or a production build:
 hugo --gc --minify
 ```
 
-Confirm there are no build errors and the new post appears at `https://f9xr.org/p/<slug>/`.
+Confirm there are no build errors and the new post renders at the deployed permalink (`/p/<slug>/` under the configured base URL).
 
-### 7. Publish Preparation
+### 7. Publish: commit, push, wait for deploy (required)
 
-Publishing happens automatically via GitHub Actions when committed to `main`. If the user is in this repo directly, the post is published once committed/pushed. If working from a fork, direct contributors to open a Pull Request for F9XR Review Board review.
+When the user asked to **publish** (not draft or plan), the order is fixed:
 
-- Do NOT commit or push unless the user explicitly asks.
+> **push → wait for deploy → dev.to → IndexNow**
+
+1. Both quality gates must pass first (`publish-gate.ps1`, then `verify-machine-readable.ps1`).
+2. Stage only the files this post needs: the page bundle, any category `_index.md`, the inbound-link edit, and the generated crosspost artifacts. Never stage raw source images, `public/`, secrets, or API keys.
+3. Commit and push. A push to `main`/`master` triggers the **Build and deploy** workflow.
+4. Wait for that workflow to finish, then confirm the article URL returns HTTP 200. Do this before crossposting: dev.to and Medium fetch the cover and table images by URL, so syndicating an undeployed post ships broken images.
+
+```powershell
+git add content/post/<slug> content/categories/<category> .crosspost/<slug> static/crosspost/<slug>
+git commit -m "Add <short description>"
+git push
+```
+
+Verify the deploy with the GitHub API (no `gh` required):
+
+```powershell
+(Invoke-RestMethod "https://api.github.com/repos/f9xr/dev9b/actions/runs?per_page=1").workflow_runs[0] |
+    Select-Object name, status, conclusion, head_sha
+```
+
+Confirm the post URL is live before continuing.
+
+- Do NOT commit or push unless the user explicitly asked to publish.
 - Never commit secrets or API keys.
+
+### 8. Publish to dev.to (required after push)
+
+Run this only after the push is deployed:
+
+```powershell
+python scripts/crosspost/crosspost.py build <slug>
+python scripts/crosspost/crosspost.py publish <slug>
+```
+
+`publish` builds if needed, checks the cover URL, and creates or updates the dev.to article under the organization in `.crosspost.json` (`f9xrteam`). It needs `$DEV_TO_API_KEY` or `~/.devto.key` (never commit either). Record the returned dev.to URL. If the key is missing, stop and tell the user instead of skipping silently.
+
+### 9. Ping IndexNow (required, after dev.to)
+
+The deploy workflow pings all article URLs, but the post-syndication ping is a separate required step. Run it **after** the dev.to copy is live:
+
+```powershell
+python scripts/ping-indexnow.py <slug>
+```
+
+This submits `<site_url>/p/<slug>/` with the site's IndexNow key and key location (read from `.crosspost.json`). Use `--dry-run` to inspect the payload, and `--all` to resubmit every built post. A `200` or `202` is success; anything else is a failure to fix, not a warning to ignore.
+
+### 10. Medium and AWS Builder Center (manual, optional)
+
+Medium and Builder Center still need a signed-in browser: follow `.crosspost/<slug>/instructions.txt`. See the **crosspost** skill for the full flow.
+
 
 ---
 
@@ -364,6 +437,7 @@ Slug: lowercase, hyphens for spaces, descriptor of the article.
 ## Reminders
 
 - Always give the post a cover image inside its page bundle — never publish without one.
+- Always include real website or app screenshots inside the body when the product has a public interface. Minimum 2, target 3-4, as local WebP files with descriptive alt text and captions. The cover does not replace them.
 - Keep content educational and non-promotional.
 - Categories live under `content/categories/<name>/_index.md`; create a `_index.md` with `title`, `description`, and optional badge `style` when adding a new category.
 - Add a `description` to every post and every page for SEO.

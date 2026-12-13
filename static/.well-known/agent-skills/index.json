@@ -6,7 +6,7 @@
       "type": "skill-md",
       "description": "Publish a blog post to the F9XR Dev9b Hugo site on GitHub Pages. Generates Hugo front-matter, Markdown body, SEO metadata, the F9XR branding, and runs the publish-gate quality check before shipping.",
       "url": "https://f9xr.org/.well-known/agent-skills/blog-publisher/SKILL.md",
-      "digest": "sha256:f9a3db1b68a3339454e0f81f423b95e9d35e948e9b55d61ba11d38f8807766b2"
+      "digest": "sha256:7b48376473dbc214ed16eaeb223a9649f46115147b04f15f004e09cf33c83046"
     },
     {
       "name": "mindmap",
