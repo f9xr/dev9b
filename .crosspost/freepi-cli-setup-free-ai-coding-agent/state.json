@@ -1,0 +1,20 @@
+{
+  "slug": "freepi-cli-setup-free-ai-coding-agent",
+  "title": "Freepi CLI Setup: Free AI Coding Agent, Zero API Keys",
+  "site_url": "https://f9xr.org/dev9b/p/freepi-cli-setup-free-ai-coding-agent/",
+  "generated_at": "2026-12-13T14:09:18+00:00",
+  "cover_url": "https://raw.githubusercontent.com/f9xr/dev9b/master/content/post/freepi-cli-setup-free-ai-coding-agent/cover.jpg",
+  "artifacts": {
+    "devto.md": ".crosspost/freepi-cli-setup-free-ai-coding-agent/devto.md",
+    "builder.md": ".crosspost/freepi-cli-setup-free-ai-coding-agent/builder.md",
+    "builder.html": ".crosspost/freepi-cli-setup-free-ai-coding-agent/builder.html",
+    "medium.html": ".crosspost/freepi-cli-setup-free-ai-coding-agent/medium.html"
+  },
+  "devto": {
+    "id": 5255069,
+    "url": "https://dev.to/f9xrteam/freepi-cli-setup-free-ai-coding-agent-zero-api-keys-249",
+    "published": true,
+    "org": "f9xrteam",
+    "updated_at": "2026-12-13T14:06:59+00:00"
+  }
+}

@@ -288,7 +288,7 @@ def convert_alerts(body: str) -> str:
             i += 1
             continue
         kind, title = match.group(1), match.group(2).strip()
-        out.append(f"> **{kind}**" + (f" â€” {title}" if title else ""))
+        out.append(f"> **{kind}**" + (f": {title}" if title else ""))
         out.append(">")
         i += 1
         while i < len(lines):
@@ -542,15 +542,47 @@ def extract_content(page_html: str) -> str:
 
 
 def absolute_html_urls(content: str, config: dict) -> str:
+    """Make root-relative URLs in the rendered page absolute.
+
+    Hugo already writes the deployment prefix into the rendered paths
+    (``/dev9b/p/...`` under this site's Pages baseURL). So only the origin may
+    be prepended here. Prefixing ``config["site_url"]`` again produced
+    ``https://f9xr.org/dev9b/dev9b/...`` in every Medium and Builder link.
+
+    ``/yoprompts/`` is a sibling site at the domain root and never carries the
+    ``/dev9b`` prefix in the built HTML, so origin-only keeps it correct too.
+    """
     base = config["site_url"].rstrip("/")
+    root_match = re.match(r"^(https?://[^/]+)", base)
+    origin = root_match.group(1) if root_match else base
 
     def repl(match: re.Match) -> str:
         attr, quote, path = match.group(1), match.group(2) or "", match.group(3)
         if path.startswith("//"):
             return match.group(0)
-        return f'{attr}={quote}{base}{path}{quote}'
+        return f'{attr}={quote}{origin}{path}{quote}'
 
     content = re.sub(r'(src|href|poster)=("?)(/[^"\'\s>]+)\2', repl, content)
+
+    def absolutize_srcset(value: str) -> str:
+        items: list[str] = []
+        for part in value.split(","):
+            piece = part.strip()
+            if piece.startswith("/") and not piece.startswith("//"):
+                piece = origin + piece
+            items.append(piece)
+        return ", ".join(items)
+
+    content = re.sub(
+        r'srcset="([^"]*)"',
+        lambda m: 'srcset="' + absolutize_srcset(m.group(1)) + '"',
+        content,
+    )
+    content = re.sub(
+        r"srcset='([^']*)'",
+        lambda m: "srcset='" + absolutize_srcset(m.group(1)) + "'",
+        content,
+    )
     return content
 
 

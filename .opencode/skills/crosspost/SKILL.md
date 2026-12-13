@@ -33,6 +33,29 @@ python scripts/crosspost/crosspost.py latest              # newest post, all in
 `publish` builds, checks that the cover URL is reachable, and creates or updates
 the dev.to article under the organization in `.crosspost.json`.
 
+## Check the generated HTML before pasting
+
+Hugo already writes the deployment prefix into rendered paths (`/dev9b/p/...`).
+The Medium and Builder HTML must add only the origin, never `site_url`, or every
+internal link doubles the prefix (`https://f9xr.org/dev9b/dev9b/p/...`) and 404s.
+`/yoprompts/` is a sibling site at the domain root, so it must resolve to
+`https://f9xr.org/yoprompts/...` with no `/dev9b` in front.
+
+After `build`, run this from the repo root. Both counts must be zero:
+
+```powershell
+Get-ChildItem .crosspost -Recurse -Include medium.html,builder.html |
+  ForEach-Object {
+    $c = Get-Content $_.FullName -Raw
+    "{0}: double={1} yoprompts_prefix={2}" -f $_.Name,
+      ([regex]::Matches($c,'dev9b/dev9b')).Count,
+      ([regex]::Matches($c,'dev9b/yoprompts')).Count
+  }
+```
+
+Then spot-check the links. Every `f9xr.org` URL in the artifact should return
+HTTP 200 before the HTML is pasted into Medium or Builder Center.
+
 ## Prerequisites
 
 - The post passed `publish-gate.ps1`.

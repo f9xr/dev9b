@@ -1,0 +1,2 @@
+site = https://f9xr.org/dev9b/p/freepi-cli-setup-free-ai-coding-agent/
+devto = https://dev.to/f9xrteam/freepi-cli-setup-free-ai-coding-agent-zero-api-keys-249

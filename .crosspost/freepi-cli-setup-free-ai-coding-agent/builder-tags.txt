@@ -1,0 +1,4 @@
+ai-coding-agent
+vibe-coding
+developer-tools
+developer-setup

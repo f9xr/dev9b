@@ -2,7 +2,7 @@ Vibe coding gets expensive fast. A few long sessions with a frontier model insid
 
 That relay is AgentRouter. We read its setup docs, its public status feed, its terms, and its GitHub issue tracker, and we tested the moving parts that can be checked without signing up. This guide covers what the service is, how to wire it into VS Code with Claude Code or Cline, and the limits that most "free Claude" posts skip.
 
-> **NOTE** â€” Disclosure
+> **NOTE**: Disclosure
 >
 > This article contains an affiliate link. The link in this guide gives a new account a $50 credit and pays the referrer $0 on this campaign, so we earn nothing from it. We are disclosing it anyway because it is still a referral link, and we will update this note if the terms change. The limits and risk sections are written the way we would want to read them before signing up anywhere.
 >
