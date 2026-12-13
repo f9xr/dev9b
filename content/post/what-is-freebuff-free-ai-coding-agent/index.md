@@ -151,6 +151,8 @@ Two habits improve results immediately. Keep an `AGENTS.md` at the repo root wit
 
 If you want to start through the official site, the [Freebuff sign-up page](https://freebuff.com/?ref=ref-08f46570-2fc0-4b16-82ed-b3f7ece1723c&via=welcome_link) is the referral link for this guide. The CLI install above is the same product and does not require it.
 
+Freebuff is not the only ad-supported agent in this space. The [Freepi CLI setup guide](/p/freepi-cli-setup-free-ai-coding-agent/) covers another one-command option with a GitHub sign-in, a different credit model, and a heavier data trade.
+
 ## Workflows That Hold Up on a Real SaaS Codebase
 
 The difference between a good agent session and a bad one is usually context, not model choice. These workflows give the agent enough to work with.

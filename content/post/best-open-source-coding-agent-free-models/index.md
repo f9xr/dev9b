@@ -298,6 +298,8 @@ Free comes with tradeoffs. Being upfront about them saves frustration.
 
 Cline vs OpenCode comes down to control. OpenCode is terminal-first and works best when you let it run through a task. Cline is IDE-first and asks for approval at each step by default. Both are open source, and both can use local models.
 
+If you would rather skip model setup entirely, a hosted agent can be the faster start. The [Freepi CLI setup guide](/p/freepi-cli-setup-free-ai-coding-agent/) walks through a free terminal agent that signs in with GitHub and needs no API keys, with its allowance and data trade spelled out.
+
 ## Frequently asked questions
 
 ### What is the best open-source coding agent in 2026?
