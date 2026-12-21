@@ -58,7 +58,7 @@ Hermes Agent is built by Nous Research and released under the MIT license. It is
 - Connects to 20+ messaging platforms through a single gateway
 - Works with almost any model provider: OpenRouter, Anthropic, OpenAI, Nous Portal, local endpoints, or Hostinger's own AI Router credits
 
-You install it once, point it at a model, and it keeps working even when your laptop is closed. That is why a VPS is the natural home for it. If you are still deciding which agent runtime fits your workflow, our [Grok Bot setup guide](/p/how-to-setup-grokbot/) covers a desktop-first alternative.
+You install it once, point it at a model, and it keeps working even when your laptop is closed. That is why a VPS is the natural home for it. If you want to install it on your own machine first, our [Hermes Agent setup guide for Windows, Mac and Linux](/p/how-to-setup-hermes-agent-windows-mac-linux/) walks through the local one-line installs and first-run checks. If you are still deciding which agent runtime fits your workflow, our [Grok Bot setup guide](/p/how-to-setup-grokbot/) covers a desktop-first alternative.
 
 ## Why Hostinger VPS for Hermes Agent?
 

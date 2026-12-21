@@ -298,7 +298,7 @@ Concrete checklist before finishing:
 - Use tables, bullet lists, blockquotes, bold/italic appropriately.
 - **Internal links**: weave **at least 3 relative `/p/<slug>/` links** inline into the body (publish gate warns below 3, FAILs below 2). Use **relative URLs only** — never `https://f9xr.org/p/...` absolute form. Every newly published post needs an inbound link from an existing post too (readers must be able to reach it).
 - **External links**: always descriptive anchors (never bare URLs or "here"/"learn more").
-- **No "Recommended Reading"/"Related Reading"/related-link-list sections.** All related links are woven inline into the prose. The publish gate and the consistency audit FAIL on these sections.
+- **No "Recommended Reading"/"Related Reading"/related-link-list sections.** All related links are woven inline into the prose. The publish gate and the consistency audit FAIL on these sections. The theme no longer renders an automatic "Related Articles" block, so do not add one to the body either.
 - **Affiliate links**: if a post contains affiliate URLs (e.g. `?via=`, `ref=`, `partner=` query params), add the disclosure callout blockquote directly after the intro: `> [!NOTE] Disclosure` stating links are affiliate links. The publish gate FAILs affiliate links without disclosure.
 - **Alt text on every inline image**, and inline images must be local page-bundle files (never remote/`?via=`-style image URLs). Website and app posts need 2-4 real screenshots in the body, with descriptive alt text and captions (see 2c).
 - Article length: **at least 1000 words; target 1200-2500** (prose after removing code fences). Welcome/intro pages are exempt.
