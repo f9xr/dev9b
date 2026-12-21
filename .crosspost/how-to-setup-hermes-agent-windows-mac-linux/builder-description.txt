@@ -1,0 +1,1 @@
+Install Hermes Agent by Nous Research on Windows, macOS and Linux. Copy-paste commands, provider setup, fixes for common errors and safety tips.

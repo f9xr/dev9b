@@ -1,0 +1,20 @@
+{
+  "slug": "how-to-setup-hermes-agent-windows-mac-linux",
+  "title": "Hermes Agent Setup: Windows, Mac & Linux Step by Step",
+  "site_url": "https://f9xr.org/dev9b/p/how-to-setup-hermes-agent-windows-mac-linux/",
+  "generated_at": "2026-12-21T09:04:14+00:00",
+  "cover_url": "https://raw.githubusercontent.com/f9xr/dev9b/master/content/post/how-to-setup-hermes-agent-windows-mac-linux/cover.jpg",
+  "artifacts": {
+    "devto.md": ".crosspost/how-to-setup-hermes-agent-windows-mac-linux/devto.md",
+    "builder.md": ".crosspost/how-to-setup-hermes-agent-windows-mac-linux/builder.md",
+    "builder.html": ".crosspost/how-to-setup-hermes-agent-windows-mac-linux/builder.html",
+    "medium.html": ".crosspost/how-to-setup-hermes-agent-windows-mac-linux/medium.html"
+  },
+  "devto": {
+    "id": 5326377,
+    "url": "https://dev.to/f9xrteam/hermes-agent-setup-windows-mac-linux-step-by-step-4ma8",
+    "published": true,
+    "org": "f9xrteam",
+    "updated_at": "2026-12-21T09:04:19+00:00"
+  }
+}

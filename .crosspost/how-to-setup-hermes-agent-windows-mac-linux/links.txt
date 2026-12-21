@@ -1,0 +1,2 @@
+site = https://f9xr.org/dev9b/p/how-to-setup-hermes-agent-windows-mac-linux/
+devto = https://dev.to/f9xrteam/hermes-agent-setup-windows-mac-linux-step-by-step-4ma8
