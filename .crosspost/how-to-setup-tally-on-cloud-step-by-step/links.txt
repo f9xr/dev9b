@@ -1,0 +1,1 @@
+site = https://f9xr.org/dev9b/p/how-to-setup-tally-on-cloud-step-by-step/

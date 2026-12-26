@@ -38,8 +38,11 @@ the dev.to article under the organization in `.crosspost.json`.
 Hugo already writes the deployment prefix into rendered paths (`/dev9b/p/...`).
 The Medium and Builder HTML must add only the origin, never `site_url`, or every
 internal link doubles the prefix (`https://f9xr.org/dev9b/dev9b/p/...`) and 404s.
-`/yoprompts/` is a sibling site at the domain root, so it must resolve to
-`https://f9xr.org/yoprompts/...` with no `/dev9b` in front.
+`/yoprompts/`, `/pages/` and `/articles/` are root-site paths, not part of the
+Dev9b project site, so they must resolve to `https://f9xr.org/yoprompts/...`,
+`https://f9xr.org/pages/...` and `https://f9xr.org/articles/...` with no
+`/dev9b` in front. The Hugo link render hook and the Markdown rewrite both keep
+those paths at the domain root.
 
 After `build`, run this from the repo root. Both counts must be zero:
 

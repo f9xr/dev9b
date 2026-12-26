@@ -1,0 +1,13 @@
+{
+  "slug": "how-to-setup-tally-on-cloud-step-by-step",
+  "title": "How to Set Up Tally on Cloud: RDP, TVU & Backups",
+  "site_url": "https://f9xr.org/dev9b/p/how-to-setup-tally-on-cloud-step-by-step/",
+  "generated_at": "2026-12-26T09:36:50+00:00",
+  "cover_url": "https://raw.githubusercontent.com/f9xr/dev9b/master/content/post/how-to-setup-tally-on-cloud-step-by-step/cover.jpg",
+  "artifacts": {
+    "devto.md": ".crosspost/how-to-setup-tally-on-cloud-step-by-step/devto.md",
+    "builder.md": ".crosspost/how-to-setup-tally-on-cloud-step-by-step/builder.md",
+    "builder.html": ".crosspost/how-to-setup-tally-on-cloud-step-by-step/builder.html",
+    "medium.html": ".crosspost/how-to-setup-tally-on-cloud-step-by-step/medium.html"
+  }
+}

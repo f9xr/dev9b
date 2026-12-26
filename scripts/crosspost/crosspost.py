@@ -374,13 +374,19 @@ def rewrite_markdown_urls(body: str, config: dict, slug: str) -> str:
         clean = posixpath.normpath(target.lstrip("./"))
         return f"![{alt}]({raw_url(config, f'content/post/{slug}/{clean}')})"
 
-    body = re.sub(r"!\[([^\]]*)\]\(([^)\s]+)(?:\s+[\"'][^\"']*[\"'])?\)", image, body)
+    body = re.sub(
+        r'''!\[([^\]]*)\]\(([^)\s]+)(?:\s+(?:"[^"]*"|'[^']*'))?\)''',
+        image,
+        body,
+    )
 
     def link(match: re.Match) -> str:
         label, target = match.group(1), match.group(2).strip()
         if re.match(r"^(https?:|mailto:|#|tel:)", target):
             return match.group(0)
-        if target.startswith("/yoprompts/"):
+        # /yoprompts/, /pages/ and /articles/ are root-site paths, not under
+        # the Dev9b base path, so point them at the domain origin.
+        if target.startswith(("/yoprompts/", "/pages/", "/articles/")):
             return f"[{label}]({root_site}{target})"
         if target.startswith("/"):
             return f"[{label}]({base_site}{target})"

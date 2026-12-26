@@ -17,12 +17,13 @@
     trimmed first; locally (baseURL https://f9xr.org/) the output is unchanged,
     and under the /dev9b/ Pages deployment every link gets the correct prefix.
 
-    /yoprompts/ is a sibling site at the domain root, not under /dev9b/, so it
-    must keep its leading slash instead of gaining the deployment prefix.
+    /yoprompts/, /pages/ and /articles/ are root-site paths, not under /dev9b/,
+    so they must keep their leading slash instead of gaining the deployment
+    prefix.
 */ -}}
 {{- $external := strings.HasPrefix .Destination "http" -}}
 {{- $dest := .Destination -}}
-{{- $rootSibling := hasPrefix $dest "/yoprompts/" -}}
+{{- $rootSibling := or (hasPrefix $dest "/yoprompts/") (hasPrefix $dest "/pages/") (hasPrefix $dest "/articles/") -}}
 {{- if and (not $external) (hasPrefix $dest "/") (not (hasPrefix $dest "//")) (not $rootSibling) -}}
     {{- $dest = $dest | strings.TrimPrefix "/" | relURL -}}
 {{- end -}}
