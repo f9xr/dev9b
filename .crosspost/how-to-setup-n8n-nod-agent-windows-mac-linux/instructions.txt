@@ -9,7 +9,7 @@ Commit and push this article, .crosspost/how-to-setup-n8n-nod-agent-windows-mac-
 before publishing anywhere. dev.to and Medium fetch images by URL.
 
 DEV.TO
-  Published by this tool. Status: not published yet
+  Published by this tool. Status: live https://dev.to/f9xrteam/n8n-nod-setup-on-windows-mac-linux-step-by-step-35h3
   File: .crosspost/how-to-setup-n8n-nod-agent-windows-mac-linux/devto.md (source stays published: false).
 
 MEDIUM

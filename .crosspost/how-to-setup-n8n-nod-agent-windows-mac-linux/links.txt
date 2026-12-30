@@ -1,1 +1,2 @@
 site = https://f9xr.org/dev9b/p/how-to-setup-n8n-nod-agent-windows-mac-linux/
+devto = https://dev.to/f9xrteam/n8n-nod-setup-on-windows-mac-linux-step-by-step-35h3
