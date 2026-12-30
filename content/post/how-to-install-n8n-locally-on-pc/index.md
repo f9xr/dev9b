@@ -56,7 +56,7 @@ n8n is a fair-code workflow automation tool with a visual editor, hundreds of in
 - Easy debugging of Code nodes, HTTP requests, and error workflows
 - A free Community edition with almost all core features
 
-Self-hosting locally is ideal for development, learning, and building custom nodes. If you plan to wire an AI agent into those workflows, our [AI Coding Agents Explained](/p/ai-coding-agents-explained/) guide covers how this kind of tooling thinks under the hood. For production or team use you will later move to a proper server or n8n Cloud, but the local install is the best place to start.
+Self-hosting locally is ideal for development, learning, and building custom nodes. If you plan to wire an AI agent into those workflows, our [AI Coding Agents Explained](/p/ai-coding-agents-explained/) guide covers how this kind of tooling thinks under the hood. If you want the standalone personal agent that works alongside n8n, our [n8n Nod setup guide for Windows, Mac and Linux](/p/how-to-setup-n8n-nod-agent-windows-mac-linux/) walks through the desktop app, WSL 2 and self-host routes. For production or team use you will later move to a proper server or n8n Cloud, but the local install is the best place to start.
 
 ![n8n workflow editor showing an IT operations automation](workflow.svg)
 

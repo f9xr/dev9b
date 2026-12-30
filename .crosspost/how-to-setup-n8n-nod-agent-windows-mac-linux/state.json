@@ -1,0 +1,13 @@
+{
+  "slug": "how-to-setup-n8n-nod-agent-windows-mac-linux",
+  "title": "n8n Nod Setup on Windows, Mac & Linux (Step by Step)",
+  "site_url": "https://f9xr.org/dev9b/p/how-to-setup-n8n-nod-agent-windows-mac-linux/",
+  "generated_at": "2026-12-30T15:29:49+00:00",
+  "cover_url": "https://raw.githubusercontent.com/f9xr/dev9b/master/content/post/how-to-setup-n8n-nod-agent-windows-mac-linux/cover.jpg",
+  "artifacts": {
+    "devto.md": ".crosspost/how-to-setup-n8n-nod-agent-windows-mac-linux/devto.md",
+    "builder.md": ".crosspost/how-to-setup-n8n-nod-agent-windows-mac-linux/builder.md",
+    "builder.html": ".crosspost/how-to-setup-n8n-nod-agent-windows-mac-linux/builder.html",
+    "medium.html": ".crosspost/how-to-setup-n8n-nod-agent-windows-mac-linux/medium.html"
+  }
+}

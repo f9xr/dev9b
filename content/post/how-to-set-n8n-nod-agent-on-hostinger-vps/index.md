@@ -65,7 +65,7 @@ Because it is a research preview, expect rough edges and occasional breaking cha
 
 ## Why Hostinger VPS for Nod?
 
-Hostinger already has a popular one-click n8n template. The same KVM plans work cleanly for Nod because the official self-host kit is just Docker Compose. If you prefer a desktop install, our walkthrough on [installing n8n locally on a PC](/p/how-to-install-n8n-locally-on-pc/) covers that route. On a VPS you get:
+Hostinger already has a popular one-click n8n template. The same KVM plans work cleanly for Nod because the official self-host kit is just Docker Compose. If you prefer a desktop install, our [n8n Nod setup guide for Windows, Mac and Linux](/p/how-to-setup-n8n-nod-agent-windows-mac-linux/) walks through the local desktop app, while our walkthrough on [installing n8n locally on a PC](/p/how-to-install-n8n-locally-on-pc/) covers the workflow platform itself. On a VPS you get:
 
 - Predictable pricing and NVMe storage
 - Easy root/SSH access

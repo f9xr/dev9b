@@ -1,0 +1,1 @@
+Install n8n Nod, the open-source personal AI agent, on Windows 11, macOS or Linux. Requirements, model setup, approvals, safety tips and fixes.
