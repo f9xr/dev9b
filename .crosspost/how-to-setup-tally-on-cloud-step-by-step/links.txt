@@ -1,2 +1,0 @@
-site = https://f9xr.org/dev9b/p/how-to-setup-tally-on-cloud-step-by-step/
-devto = https://dev.to/f9xrteam/how-to-set-up-tally-on-cloud-rdp-tvu-backups-30mp

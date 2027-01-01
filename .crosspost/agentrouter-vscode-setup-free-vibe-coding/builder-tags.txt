@@ -1,4 +1,0 @@
-ai-coding-agent
-vibe-coding
-vscode
-developer-tools

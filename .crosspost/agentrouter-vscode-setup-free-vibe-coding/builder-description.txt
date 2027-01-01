@@ -1,1 +1,0 @@
-What AgentRouter is, how to set it up in VS Code with Claude Code or Cline, and what the free credits, daily quotas, and privacy trade-offs really mean.

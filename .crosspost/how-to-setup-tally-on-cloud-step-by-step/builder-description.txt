@@ -1,1 +1,0 @@
-Set up TallyPrime on a cloud server with RDP, the right TVU licence, locked-down access and daily backups. A step-by-step guide for developers.

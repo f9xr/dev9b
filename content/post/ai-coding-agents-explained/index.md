@@ -172,3 +172,5 @@ Agents are moving into market work too. The [MiroFish repo walkthrough](/p/mirof
 ## Conclusion
 
 Agents are young, but the mental model is stable: a reasoning model wrapped in tools, bounded by permissions, that checks its own work. Try it on a small project first - install [OpenCode in VS Code](/p/opencode-vscode-setup/), watch it work, and keep our [contributor guide](/contribute/) in mind if you want to write up what you learn. Guides like this one are reviewed against the standards in our [editorial policy](/editorial-policy/).
+
+For a practical reset before your next project, our [2027 developer checklist](/p/happy-new-year-2027-developers-f9xr/) covers runtime end-of-life dates, secret scans and a goal-setting method that fits around real work.
